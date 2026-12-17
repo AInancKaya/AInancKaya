@@ -21,4 +21,4 @@ With [uv](https://docs.astral.sh/uv/) installed, scan any public GitHub reposito
 uvx --from git+https://github.com/AInancKaya/repotara tara owner/repo
 ```
 
-I use AI coding tools in my work and say so in the projects where I do.
+I use AI coding tools, including Claude, in my work.
